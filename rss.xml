@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>System design Podcasts</title>
+    <link>https://drive.google.com/drive/folders/112A1WtTNdi8o6JxBk8KfqtdIeklIMmXC</link>
+    <language>en-us</language>
+    <description>Private podcast feed generated from NotebookLM episodes.</description>
+    <itunes:author>Vignesh</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Wed, 13 Aug 2025 10:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>Scaling Global Apps</title>
+      <description>EPISODE_DESCRIPTION</description>
+      <pubDate>Wed, 13 Aug 2025 09:00:00 GMT</pubDate>
+      <enclosure url="https://drive.google.com/uc?export=download&id=1Vgg8dfb6YalPd_HYtLdv64DJC4ovcU0M" length="106954752" type="audio/mpeg"/>
+      <guid>https://drive.google.com/uc?export=download&id=1Vgg8dfb6YalPd_HYtLdv64DJC4ovcU0M</guid>
+      <itunes:duration>92:45</itunes:duration>
+    </item>
+
+    <item>
+      <title>Batch and Streaming</title>
+      <description>EPISODE_DESCRIPTION</description>
+      <pubDate>Wed, 13 Aug 2025 09:00:00 GMT</pubDate>
+      <enclosure url="https://drive.google.com/uc?export=download&id=16kiLo4sOspVDntwq7TRDgauk1w12LkVa" length="PUT-BYTES-HERE" type="audio/mpeg"/>
+      <guid>https://drive.google.com/uc?export=download&id=16kiLo4sOspVDntwq7TRDgauk1w12LkVa</guid>
+      <itunes:duration>55:45</itunes:duration>
+    </item>
+  </channel>
+</rss>
+
